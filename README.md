@@ -23,9 +23,8 @@ así que conozco desde adentro los procesos que después sistematizo.
 - **Trabajo:** Analista de Procesos y Sistemas y desarrollador full stack (remoto) en una empresa de urbanizaciones.
   Diseño y mantengo un sistema web de administración de lotes financiados: cuotas, control de mora y caja diaria.
 - **Freelance:** desarrollo web a medida desde 2024, con React/Vite y bases de datos relacionales.
-- **Estudio:** 4.º año de Ingeniería Informática en UCASAL, con 35 de 60 materias aprobadas (58 %).
-  Cursando Ingeniería de Software, Sistemas III, Redes II, Bases de Datos II, Lenguajes IV,
-  Sistemas Operativos e Investigación Operativa II.
+- **Estudio:** 4.º año de Ingeniería Informática en UCASAL, Ingeniero al 63 % Presumiendo mi promedio de 7.68
+- **Virtud**: Crecí con la frase «el saber no ocupa lugar». Si no conozco algo, me predispongo a aprenderlo y le busco la vuelta hasta resolver el problema.
 
 ## Stack
 
