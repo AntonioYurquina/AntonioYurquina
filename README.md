@@ -49,76 +49,72 @@ También: SQL, UML, Apache.
 
 ## Proyectos públicos
 
-Los sistemas de gestión que desarrollo para clientes son privados. Estos proyectos públicos muestran cómo
-encaro la interfaz, el estado y la organización del código.
-
-**Todos los proyectos, con demo y el caso de estudio del sistema en producción: [antonioyurquina.github.io](https://antonioyurquina.github.io)**
+Cada uno abre una demo en el navegador, sin registrarse y con datos ficticios. Todo junto, con el caso de estudio
+del sistema en producción, en **[antonioyurquina.github.io](https://antonioyurquina.github.io)**.
 
 <table>
   <tr>
-    <td colspan="2" valign="top">
-      <a href="https://antonioyurquina.github.io/precios-sepa-demo/"><img src="assets/preciosya.webp" alt="Captura de PreciosYa: recomendación de en qué supermercado conviene comprar la lista del mes"></a>
-      <h3>PreciosYa</h3>
-      <p>Comparador de precios de supermercados de Salta con los datos abiertos SEPA (Precios Claros): cargás la lista de compras del mes y te dice en qué súper conviene comprar, cuánto ahorrás y cuál es la mejor combinación entre cadenas, con promociones y su vigencia. Los precios se actualizan solos todos los días con un ETL propio.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>React</code> <code>TypeScript</code> <code>Docker</code></p>
-      <p><a href="https://antonioyurquina.github.io/precios-sepa-demo/">Demo</a> · <a href="https://github.com/AntonioYurquina/precios-sepa">Código</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <a href="https://antonioyurquina.github.io/Cuspide-Demo/"><img src="assets/cuspide.webp" alt="Captura de Cúspide: agenda del día, odontograma y plan de tratamiento listo para imprimir"></a>
-      <h3>Cúspide</h3>
-      <p>SaaS de gestión para consultorios de salud: sitio público con turnos online y tienda, y un panel con agenda, pacientes, facturación y roles con permisos. Un conmutador cambia en vivo entre odontología, medicina y kinesiología: se adaptan la ficha clínica, el vocabulario y los documentos imprimibles. Demo con datos ficticios y sin backend; el acceso es de un clic desde el ingreso.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Tailwind</code></p>
-      <p><a href="https://antonioyurquina.github.io/Cuspide-Demo/">Demo</a> · <a href="https://github.com/AntonioYurquina/Cuspide-Demo">Código</a></p>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <a href="https://antonioyurquina.github.io/proto-loteos-cobranzas/"><img src="assets/mojon.webp" alt="Captura de Mojón: tablero de loteos y cobranzas"></a>
-      <h3>Mojón · Loteos y cobranzas</h3>
-      <p>Stock de lotes de varios loteos, fichas de compradores con plan de cuotas, cobranza mensual, caja por desarrollo y escrituración. Datos 100 % ficticios.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>Tailwind</code></p>
-      <p><a href="https://antonioyurquina.github.io/proto-loteos-cobranzas/">Demo</a> · <a href="https://github.com/AntonioYurquina/proto-loteos-cobranzas">Código</a></p>
+      <a href="https://antonioyurquina.github.io/precios-sepa-demo/"><img src="assets/miniaturas/preciosya.webp" width="100%" alt="Captura de PreciosYa"></a>
+      <br><b>PreciosYa</b><br>
+      Comparador de precios de supermercados de Salta con datos abiertos SEPA y actualización diaria.<br>
+      <sub>Python · FastAPI · PostgreSQL · React</sub><br>
+      <a href="https://antonioyurquina.github.io/precios-sepa-demo/">Demo</a> · <a href="https://github.com/AntonioYurquina/precios-sepa">Código</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://antonioyurquina.github.io/pulso-demo/"><img src="assets/pulso.webp" alt="Captura de Pulso: ingreso de la demo"></a>
-      <h3>Pulso</h3>
-      <p>SaaS de gestión para gimnasios: varios gimnasios en una sola instalación, cada uno aislado de los demás, con usuarios, roles y permisos. Demo sin servidor; se entra con un clic.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>Express</code> <code>Prisma</code></p>
-      <p><a href="https://antonioyurquina.github.io/pulso-demo/">Demo</a> · Código privado</p>
+      <a href="https://antonioyurquina.github.io/Cuspide-Demo/"><img src="assets/miniaturas/cuspide.webp" width="100%" alt="Captura de Cúspide"></a>
+      <br><b>Cúspide</b><br>
+      SaaS para consultorios de salud: turnos, pacientes, facturación y roles.<br>
+      <sub>React · TypeScript · Tailwind</sub><br>
+      <a href="https://antonioyurquina.github.io/Cuspide-Demo/">Demo</a> · <a href="https://github.com/AntonioYurquina/Cuspide-Demo">Código</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://antonioyurquina.github.io/Hotel-Refugio/"><img src="assets/hotel-refugio.webp" alt="Captura de Hotel Refugio: sitio público, panel de operador con calendario de reservas y panel de gerencia con gráficos"></a>
-      <h3>Hotel Refugio</h3>
-      <p>Sistema de gestión hotelero (proyecto de la facultad) con tres frentes: sitio público con habitaciones y reservas, panel de operador con calendario, rack de reservas y mapa de habitaciones, y panel de gerencia con ingresos, ocupación y estadía promedio. Demo con datos ficticios y sin servidor; el acceso es de un clic desde el ingreso.</p>
-      <p><code>React</code> <code>Vite</code> <code>Bootstrap</code> <code>Chart.js</code> <code>React Router</code></p>
-      <p><a href="https://antonioyurquina.github.io/Hotel-Refugio/">Demo</a> · <a href="https://github.com/AntonioYurquina/Hotel-Refugio">Código</a></p>
+      <a href="https://antonioyurquina.github.io/proto-loteos-cobranzas/"><img src="assets/miniaturas/mojon.webp" width="100%" alt="Captura de Mojón · Loteos y cobranzas"></a>
+      <br><b>Mojón · Loteos y cobranzas</b><br>
+      Stock de lotes, planes de cuotas, cobranza y caja por desarrollo.<br>
+      <sub>React · TypeScript · Tailwind</sub><br>
+      <a href="https://antonioyurquina.github.io/proto-loteos-cobranzas/">Demo</a> · <a href="https://github.com/AntonioYurquina/proto-loteos-cobranzas">Código</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://antonioyurquina.github.io/Prototipo-Startup-Modelos-3D/"><img src="assets/modelos3d.webp" alt="Captura de Mercado 3D: portada y catálogo de modelos 3D con búsqueda y filtros por formato"></a>
-      <h3>Mercado 3D</h3>
-      <p>MVP de marketplace de modelos 3D: catálogo con búsqueda y filtros, checkout simulado en tres pasos y panel operativo con embudo de conversión y generador de links de descarga.</p>
-      <p><code>React</code> <code>Vite</code> <code>Tailwind</code></p>
-      <p><a href="https://antonioyurquina.github.io/Prototipo-Startup-Modelos-3D/">Demo</a> · <a href="https://github.com/AntonioYurquina/Prototipo-Startup-Modelos-3D">Código</a></p>
+      <a href="https://antonioyurquina.github.io/pulso-demo/"><img src="assets/miniaturas/pulso.webp" width="100%" alt="Captura de Pulso"></a>
+      <br><b>Pulso</b><br>
+      SaaS para gimnasios: varios gimnasios aislados en una instalación, con roles y permisos.<br>
+      <sub>React · TypeScript · Express · Prisma</sub><br>
+      <a href="https://antonioyurquina.github.io/pulso-demo/">Demo</a> · Código privado
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://antonioyurquina.github.io/NutriCalcApp/"><img src="assets/nutricalc.webp" alt="Captura de NutriCalc: lista de alimentos con cantidades editables y resumen del día con anillo de macronutrientes y meta calórica"></a>
-      <h3>NutriCalc</h3>
-      <p>Calculadora de calorías y macros: buscador de alimentos, cantidades editables, resumen del día con meta calórica ajustable, modo oscuro y uso completo desde el teclado.</p>
-      <p><code>React</code> <code>Recharts</code> <code>Tailwind</code></p>
-      <p><a href="https://antonioyurquina.github.io/NutriCalcApp/">Demo</a> · <a href="https://github.com/AntonioYurquina/NutriCalcApp">Código</a></p>
+      <a href="https://antonioyurquina.github.io/Hotel-Refugio/"><img src="assets/miniaturas/hotel-refugio.webp" width="100%" alt="Captura de Hotel Refugio"></a>
+      <br><b>Hotel Refugio</b><br>
+      Sistema hotelero con sitio público y paneles de operador y gerencia (proyecto en equipo, facultad).<br>
+      <sub>React · Bootstrap · Chart.js</sub><br>
+      <a href="https://antonioyurquina.github.io/Hotel-Refugio/">Demo</a> · <a href="https://github.com/AntonioYurquina/Hotel-Refugio">Código</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://antonioyurquina.github.io/Pagina-de-Muestra---Tatuador/"><img src="assets/tatuador.webp" alt="Captura de la landing page de un tatuador con diseño oscuro y dorado"></a>
-      <h3>Landing para tatuador</h3>
-      <p>Landing page premium: diseño oscuro, animaciones, galería de trabajos, testimonios y formulario de contacto.</p>
-      <p><code>React</code> <code>Tailwind</code> <code>Framer Motion</code></p>
-      <p><a href="https://antonioyurquina.github.io/Pagina-de-Muestra---Tatuador/">Demo</a> · <a href="https://github.com/AntonioYurquina/Pagina-de-Muestra---Tatuador">Código</a></p>
+      <a href="https://antonioyurquina.github.io/Prototipo-Startup-Modelos-3D/"><img src="assets/miniaturas/modelos3d.webp" width="100%" alt="Captura de Mercado 3D"></a>
+      <br><b>Mercado 3D</b><br>
+      MVP de marketplace: catálogo con filtros, checkout en tres pasos y métricas de conversión.<br>
+      <sub>React · Vite · Tailwind</sub><br>
+      <a href="https://antonioyurquina.github.io/Prototipo-Startup-Modelos-3D/">Demo</a> · <a href="https://github.com/AntonioYurquina/Prototipo-Startup-Modelos-3D">Código</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://antonioyurquina.github.io/NutriCalcApp/"><img src="assets/miniaturas/nutricalc.webp" width="100%" alt="Captura de NutriCalc"></a>
+      <br><b>NutriCalc</b><br>
+      Calculadora de calorías y macros con resumen diario y modo oscuro.<br>
+      <sub>React · Recharts · Tailwind</sub><br>
+      <a href="https://antonioyurquina.github.io/NutriCalcApp/">Demo</a> · <a href="https://github.com/AntonioYurquina/NutriCalcApp">Código</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://antonioyurquina.github.io/Pagina-de-Muestra---Tatuador/"><img src="assets/miniaturas/tatuador.webp" width="100%" alt="Captura de Landing para tatuador"></a>
+      <br><b>Landing para tatuador</b><br>
+      Landing oscura con animaciones, galería y contacto.<br>
+      <sub>React · Tailwind · Framer Motion</sub><br>
+      <a href="https://antonioyurquina.github.io/Pagina-de-Muestra---Tatuador/">Demo</a> · <a href="https://github.com/AntonioYurquina/Pagina-de-Muestra---Tatuador">Código</a>
     </td>
   </tr>
 </table>
