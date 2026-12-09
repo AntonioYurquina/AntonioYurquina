@@ -71,8 +71,8 @@ del sistema en producción, en **[antonioyurquina.github.io](https://antonioyurq
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://antonioyurquina.github.io/proto-loteos-cobranzas/"><img src="assets/miniaturas/mojon.webp" width="100%" alt="Captura de Mojón · Loteos y cobranzas"></a>
-      <br><b>Mojón · Loteos y cobranzas</b><br>
+      <a href="https://antonioyurquina.github.io/proto-loteos-cobranzas/"><img src="assets/miniaturas/lindero.webp" width="100%" alt="Captura de Lindero · Loteos y cobranzas"></a>
+      <br><b>Lindero · Loteos y cobranzas</b><br>
       Stock de lotes, planes de cuotas, cobranza y caja por desarrollo.<br>
       <sub>React · TypeScript · Tailwind</sub><br>
       <a href="https://antonioyurquina.github.io/proto-loteos-cobranzas/">Demo</a> · <a href="https://github.com/AntonioYurquina/proto-loteos-cobranzas">Código</a>
